@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>دهان فلل ومنازل بالرياض | صباغ الرياض</title>
-<meta name="description" content="صباغ الرياض يقدم خدمات دهان الفلل والمنازل والشقق والواجهات والأسقف والديكورات الداخلية بالرياض، بتشطيبات أنيقة وألوان عصرية.">
-<meta name="keywords" content="دهان فلل بالرياض، صباغ فلل، دهان منازل، معلم دهانات الرياض، دهانات داخلية وخارجية">
+<meta name="description" content="صباغ الرياض لخدمات دهان الفلل والمنازل والغرف والمجالس والواجهات والأسقف بالرياض. دهانات داخلية وخارجية وتشطيبات أنيقة.">
 <link rel="canonical" href="https://sabagh-riyadh.com/dahan-villas.html">
+<meta name="robots" content="index,follow">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f6f8;color:#292929;line-height:1.9}
@@ -15,7 +15,7 @@ header{background:#101b35;color:white;padding:18px;text-align:center;border-bott
 .logo{font-size:28px;color:#e4bd64;font-weight:bold}
 nav{margin-top:10px}
 nav a{color:white;text-decoration:none;margin:6px;font-size:14px}
-.hero{background:linear-gradient(#101b3599,#101b35c9),url('https://static.wixstatic.com/media/6a6292_b5e33b7e9fb14b4da42f5f8f8578717b~mv2.jpg/v1/fill/w_1024%2Ch_559%2Cal_c/6a6292_b5e33b7e9fb14b4da42f5f8f8578717b~mv2.jpg') center/cover;padding:85px 15px;text-align:center;color:white}
+.hero{background:linear-gradient(#101b3599,#101b35c9),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85') center/cover;padding:85px 15px;text-align:center;color:white}
 .hero h1{color:#f0cb72;font-size:34px}
 .hero p{font-size:19px;max-width:750px;margin:15px auto}
 .btn{display:inline-block;padding:11px 24px;margin:7px;border-radius:7px;text-decoration:none;font-weight:bold}
@@ -36,14 +36,9 @@ h2:after{content:"";display:block;width:70px;height:3px;background:#c9a34a;margi
 .contact{background:white;border-radius:12px;padding:28px;text-align:center}
 footer{background:#101b35;color:white;text-align:center;padding:25px;margin-top:40px}
 footer a{color:#e4bd64;text-decoration:none}
-@media(max-width:600px){
-.hero{padding:60px 15px}
-.hero h1{font-size:27px}
-nav a{display:inline-block;margin:5px}
-}
+@media(max-width:600px){.hero{padding:60px 15px}.hero h1{font-size:27px}nav a{display:inline-block;margin:5px}}
 </style>
 </head>
-
 <body>
 
 <header>
@@ -59,7 +54,7 @@ nav a{display:inline-block;margin:5px}
 
 <div class="hero">
 <h1>دهان فلل ومنازل بالرياض</h1>
-<p>دهانات داخلية وخارجية للفلل والمنازل والشقق، وتشطيبات أنيقة بألوان عصرية تناسب ذوقك.</p>
+<p>خدمات دهان الفلل والمنازل والشقق بألوان عصرية وتشطيبات أنيقة تناسب ذوقك.</p>
 <a class="btn gold" href="tel:0539729433">اتصل الآن 0539729433</a>
 <a class="btn green" href="https://wa.me/966539729433">تواصل واتساب</a>
 </div>
@@ -67,7 +62,7 @@ nav a{display:inline-block;margin:5px}
 <section>
 <h2>أفضل خدمات دهان الفلل والمنازل بالرياض</h2>
 <p class="intro">
-يقدم صباغ الرياض خدمات دهان الفلل والمنازل والشقق، مع الاهتمام بتجهيز الجدران والأسطح واختيار الألوان المناسبة لكل مساحة. نحرص على تنفيذ أعمال الدهانات بعناية، من معالجة العيوب وتجهيز الأسطح إلى تطبيق الدهان والتأكد من جودة التشطيب النهائي. سواء كنت ترغب في تجديد منزلك أو دهان فيلا جديدة، نساعدك في اختيار الحل المناسب.
+يقدم صباغ الرياض خدمات دهان الفلل والمنازل والشقق، مع الاهتمام بتجهيز الجدران والأسطح واختيار الألوان المناسبة لكل مساحة. تشمل خدماتنا الدهانات الداخلية والخارجية وتجديد الواجهات والغرف والمجالس والأسقف. نحرص على جودة التنفيذ ونظافة المكان والاهتمام بالتفاصيل من بداية العمل حتى التشطيب النهائي.
 </p>
 </section>
 
@@ -76,27 +71,27 @@ nav a{display:inline-block;margin:5px}
 <div class="grid">
 
 <div class="card">
-<img src="https://static.wixstatic.com/media/6a6292_b5e33b7e9fb14b4da42f5f8f8578717b~mv2.jpg/v1/fill/w_1024%2Ch_559%2Cal_c/6a6292_b5e33b7e9fb14b4da42f5f8f8578717b~mv2.jpg" alt="واجهة منزل بعد أعمال تجديد الدهانات" loading="lazy">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="واجهة فيلا بتصميم خارجي أنيق" loading="lazy">
 <h3>دهان واجهات الفلل</h3>
-<p>تجديد دهانات الواجهات الخارجية واختيار ألوان متناسقة تمنح الفيلا مظهرًا أنيقًا.</p>
+<p>تجديد دهانات الواجهات الخارجية واختيار ألوان متناسقة تمنح الفيلا مظهرًا جميلًا.</p>
 </div>
 
 <div class="card">
-<img src="https://wienmaler.at/assets/img/mainFon.webp" alt="عامل دهان ينفذ دهانات الجدران الداخلية" loading="lazy">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="غرفة داخلية بألوان هادئة" loading="lazy">
 <h3>دهانات الغرف والجدران</h3>
-<p>دهان غرف النوم والمعيشة بألوان هادئة وتشطيبات مرتبة تناسب طبيعة كل غرفة.</p>
+<p>دهان غرف النوم والمعيشة بألوان هادئة وتشطيبات تناسب طبيعة كل غرفة.</p>
 </div>
 
 <div class="card">
-<img src="https://irp.cdn-website.com/c07ca59e/dms3rep/multi/ceiling-painting-detail-shot-gladstone.jpg" alt="تنفيذ دهان الأسقف والديكورات الداخلية" loading="lazy">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="ديكور داخلي وأسقف منزل" loading="lazy">
 <h3>دهان الأسقف والديكورات</h3>
-<p>تجديد الأسقف والكرانيش والتفاصيل الداخلية مع الاهتمام بتناسق الألوان والتشطيب.</p>
+<p>تجديد الأسقف والكرانيش والديكورات الداخلية مع تنسيق الألوان والتشطيبات.</p>
 </div>
 
 <div class="card">
-<img src="https://www.belmard-batiment.fr/public/img/big/artisanpeintrejpg_69737be4248ec3.27852446.jpg" alt="أعمال دهان وتجديد الأسقف داخل المنازل" loading="lazy">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="مجلس وصالة منزلية بتصميم أنيق" loading="lazy">
 <h3>دهانات المجالس والصالات</h3>
-<p>تنفيذ دهانات المجالس والصالات والممرات بما يتناسب مع المساحة والديكور الداخلي.</p>
+<p>تنفيذ دهانات المجالس والصالات والممرات بما يتناسب مع المساحة والديكور.</p>
 </div>
 
 </div>
@@ -105,22 +100,10 @@ nav a{display:inline-block;margin:5px}
 <section>
 <h2>مراحل تنفيذ أعمال الدهان</h2>
 <div class="grid">
-<div class="card">
-<h3>1. معاينة المكان</h3>
-<p>تحديد حالة الجدران والأسطح ومعرفة نوع الدهان المناسب.</p>
-</div>
-<div class="card">
-<h3>2. تجهيز الأسطح</h3>
-<p>معالجة العيوب والشقوق وتجهيز الجدران قبل البدء بالدهان.</p>
-</div>
-<div class="card">
-<h3>3. تنفيذ الدهانات</h3>
-<p>تطبيق الدهان والألوان المتفق عليها بعناية وانتظام.</p>
-</div>
-<div class="card">
-<h3>4. مراجعة التشطيب</h3>
-<p>فحص جودة العمل والاهتمام بنظافة المكان بعد الانتهاء.</p>
-</div>
+<div class="card"><h3>1. معاينة المكان</h3><p>تحديد حالة الجدران والأسطح واختيار نوع الدهان المناسب.</p></div>
+<div class="card"><h3>2. تجهيز الأسطح</h3><p>معالجة الشقوق والعيوب وتجهيز الجدران قبل البدء بالدهان.</p></div>
+<div class="card"><h3>3. تنفيذ الدهانات</h3><p>تطبيق الدهان والألوان المتفق عليها بعناية وانتظام.</p></div>
+<div class="card"><h3>4. مراجعة التشطيب النهائي</h3><p>فحص جودة العمل والاهتمام بنظافة المكان بعد الانتهاء.</p></div>
 </div>
 </section>
 
@@ -129,7 +112,7 @@ nav a{display:inline-block;margin:5px}
 <h2>لماذا تختار صباغ الرياض؟</h2>
 <ul>
 <li>الاهتمام بتجهيز الجدران والأسطح قبل الدهان.</li>
-<li>المساعدة في اختيار ألوان مناسبة للغرف والفلل.</li>
+<li>المساعدة في اختيار الألوان المناسبة للغرف والفلل.</li>
 <li>تنفيذ الدهانات الداخلية والخارجية.</li>
 <li>العناية بالتفاصيل وجودة التشطيب النهائي.</li>
 <li>الاهتمام بترتيب العمل ونظافة المكان.</li>
