@@ -95,6 +95,12 @@ color: white;
 text-align: center;
 padding: 18px;
 }
+
+.photo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0}
+.photo-gallery figure{margin:0;background:#fff;border:1px solid #e8dfca;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #00000010}
+.photo-gallery img{display:block;width:100%;height:220px;object-fit:cover}
+.photo-gallery figcaption{padding:10px 12px;color:#173650;font-weight:bold;text-align:center}
+.photo-gallery .gallery-note{grid-column:1/-1;background:#f8f4e9;border-right:4px solid #c9a44c;padding:10px 14px;border-radius:8px;font-size:14px}
 </style>
 </head>
 <body>
@@ -112,6 +118,16 @@ padding: 18px;
 </nav>
 
 <div class="container">
+<section class="photo-gallery-section" style="background:#fff;padding:20px;margin:18px 0;border-radius:12px;">
+<h2 style="color:#173650;text-align:center;">معرض صور الدهانات والتشطيبات</h2>
+<div class="photo-gallery">
+<figure><img src="https://raw.githubusercontent.com/SabaghRiyadh2026/sabagh-riyadh-site/main/%D8%A7%D9%81%D8%B6%D9%84-%D9%85%D8%B9%D9%84%D9%85-%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6.jpg" alt="نموذج من أعمال الدهانات" loading="lazy"><figcaption>نموذج من أعمال الدهانات</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/SabaghRiyadh2026/sabagh-riyadh-site/main/%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-10.jpg" alt="دهانات الجدران الداخلية" loading="lazy"><figcaption>دهانات الجدران الداخلية</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/SabaghRiyadh2026/sabagh-riyadh-site/main/%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-3.jpg" alt="دهانات الواجهات الخارجية" loading="lazy"><figcaption>دهانات الواجهات الخارجية</figcaption></figure>
+<p class="gallery-note">صور توضيحية لنماذج الدهانات والتشطيبات، وليست ادعاءً بأنها صور مشاريع منفذة بواسطة صباغ الرياض.</p>
+</div>
+</section>
+
 <section style="max-width:950px;margin:22px auto;padding:0 16px;"><img src="https://raw.githubusercontent.com/SabaghRiyadh2026/sabagh-riyadh-site/main/%D8%A7%D9%81%D8%B6%D9%84-%D9%85%D8%B9%D9%84%D9%85-%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6.jpg" alt="أعمال معلم دهانات بالرياض" style="width:100%;max-height:420px;object-fit:cover;border-radius:12px;"></section>
 
 
