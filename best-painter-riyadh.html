@@ -37,6 +37,13 @@ body{display:block!important;overflow-x:hidden;}
 body>.container,body>main,body>section,body>.wrapper,body>.content,body>.page-container{width:calc(100% - 32px)!important;max-width:1080px!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important;}
 body>header,body>nav,body>.hero,body>footer{width:100%;max-width:none;box-sizing:border-box;}
 img,video,iframe{max-width:100%;}
+
+/* توحيد الحاويات وتوسيط المحتوى على الشاشات */
+html,body{width:100%;max-width:100%;margin:0;padding:0;}
+body{overflow-x:hidden;}
+body>main,body>.container,body>section,body>.wrapper,body>.content,body>.page-container{display:block;width:calc(100% - 32px);max-width:1080px;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box;}
+body>header,body>nav,body>.hero,body>footer{box-sizing:border-box;}
+img,video,iframe{max-width:100%;}
 </style>
 </head>
 <body>
